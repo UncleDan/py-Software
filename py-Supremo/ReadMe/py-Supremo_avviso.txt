@@ -1,0 +1,45 @@
+py-Supremo - AVVISO / NOTICE
+============================
+
+ITALIANO
+
+Supremo Remote Control e' un software commerciale di Nanosystems S.r.l.
+(https://www.supremocontrol.com/), distribuito secondo la sua licenza.
+"Supremo" e il suo logo sono marchi dei rispettivi proprietari.
+
+py-Supremo e' soltanto un launcher (py-Launcher + un file INI), nato come
+utilita' personale all'interno di py-Software:
+
+- non e' affiliato a Nanosystems S.r.l. ne' da essa approvato o supportato;
+- non contiene Supremo, nessuna sua parte e nemmeno il suo logo;
+- non modifica Supremo e non aggira licenze, attivazioni o limitazioni;
+- non intende violare alcuna licenza, marchio o altro diritto.
+
+Supremo va scaricato dal sito ufficiale e usato secondo i termini di licenza
+di Nanosystems: per ogni uso che li richieda (per esempio l'uso commerciale)
+serve una licenza valida. Chi usa py-Supremo ne e' responsabile.
+
+Se ritieni che qualcosa in questo progetto violi i tuoi diritti, apri una
+segnalazione su https://github.com/UncleDan/py-Software e verra' rimosso.
+
+
+ENGLISH
+
+Supremo Remote Control is commercial software by Nanosystems S.r.l.
+(https://www.supremocontrol.com/), distributed under its own license.
+"Supremo" and its logo are trademarks of their respective owners.
+
+py-Supremo is only a launcher (py-Launcher + an INI file), made as a personal
+utility within py-Software:
+
+- it is not affiliated with, endorsed or supported by Nanosystems S.r.l.;
+- it does not contain Supremo, any part of it, or its logo;
+- it does not modify Supremo or bypass licenses, activation or limitations;
+- no infringement of any license, trademark or other right is intended.
+
+Download Supremo from the official site and use it under Nanosystems' license
+terms: any use that requires it (for example commercial use) needs a valid
+license. Users of py-Supremo are responsible for their own use.
+
+If you believe something in this project infringes your rights, open an
+issue at https://github.com/UncleDan/py-Software and it will be removed.
