@@ -5,32 +5,32 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-PortaPack"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/icon/default.svg" width="80" alt="py-PortaPack"><br><b>py-PortaPack</b></a><br>il menu dei programmi, clone Python del menu di winPenPack<br><i>the program menu, a Python clone of the winPenPack menu</i></td>
-    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-Launcher"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/alternative-icons/verde_O.svg" width="80" alt="py-Launcher"><br><b>py-Launcher</b></a><br>il launcher che rende portatile un programma<br><i>the launcher that makes a program portable</i></td>
-    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-Software"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/alternative-icons/arancio_B.svg" width="80" alt="py-Software"><br><b>py-Software</b></a><br>i progetti dei launcher, uno per programma<br><i>launcher projects, one per program</i></td>
-    <td align="center" valign="top" width="25%"><a href="https://sourceforge.net/projects/py-PortaPack/files/"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/alternative-icons/rosso_R.svg" width="80" alt="Download"><br><b>Download</b></a><br>i pacchetti pronti su SourceForge<br><i>ready-made packages on SourceForge</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-PortaPack"><img src="https://raw.githubusercontent.com/UncleDan/py-Launch/main/icon/default.svg" width="80" alt="py-PortaPack"><br><b>py-PortaPack</b></a><br>il menu dei programmi, clone Python del menu di winPenPack<br><i>the program menu, a Python clone of the winPenPack menu</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-Launch"><img src="https://raw.githubusercontent.com/UncleDan/py-Launch/main/alternative-icons/verde_O.svg" width="80" alt="py-Launch"><br><b>py-Launch</b></a><br>il launcher che rende portatile un programma<br><i>the launcher that makes a program portable</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-Software"><img src="https://raw.githubusercontent.com/UncleDan/py-Launch/main/alternative-icons/arancio_B.svg" width="80" alt="py-Software"><br><b>py-Software</b></a><br>i progetti dei launcher, uno per programma<br><i>launcher projects, one per program</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://sourceforge.net/projects/py-PortaPack/files/"><img src="https://raw.githubusercontent.com/UncleDan/py-Launch/main/alternative-icons/rosso_R.svg" width="80" alt="Download"><br><b>Download</b></a><br>i pacchetti pronti su SourceForge<br><i>ready-made packages on SourceForge</i></td>
   </tr>
 </table>
 
 Ogni programma si avvia da una sua cartella, anche su una chiavetta USB, e tiene
 lì impostazioni, profilo e dati, senza installazione. I launcher `py-<Nome>.exe`
-sono compilati con py-Launcher, clone Python di X-Launcher 1.5.4; il menu
+sono compilati con py-Launch, clone Python di X-Launcher 1.5.4; il menu
 py-PortaPack, clone Python del menu di winPenPack, li raccoglie e li avvia.
 
 *Each program starts from its own folder, even on a USB stick, and keeps its
 settings, profile and data there, without installation. The `py-<Name>.exe`
-launchers are built with py-Launcher, a Python clone of X-Launcher 1.5.4; the
+launchers are built with py-Launch, a Python clone of X-Launcher 1.5.4; the
 py-PortaPack menu, a Python clone of the winPenPack menu, gathers and starts
 them.*
 
-> py-Launcher e py-PortaPack sono cloni Python indipendenti di X-Launcher e del
+> py-Launch e py-PortaPack sono cloni Python indipendenti di X-Launcher e del
 > menu di winPenPack (winPenPack Net Menu), basati sul lavoro del progetto
 > [winPenPack](http://www.winpenpack.com/) (Danilo Leggieri, Gabriele
 > Tittonel, Roberto Bragaglia e winPenPack Development Team). Non sono prodotti
 > ufficiali di winPenPack. Codice scritto con l'assistenza di un'IA (Claude) e
 > verificato con test automatici.
 >
-> *py-Launcher and py-PortaPack are independent Python clones of X-Launcher and
+> *py-Launch and py-PortaPack are independent Python clones of X-Launcher and
 > of the winPenPack menu (winPenPack Net Menu), based on the work of the
 > winPenPack project. They are not official winPenPack products. Code written
 > with the help of an AI (Claude) and checked with automated tests.*
@@ -62,18 +62,18 @@ Il programma **non** è mai nel repository: `Bin\` resta fuori.
 
 ### Compilare un launcher
 
-Con py-Launcher clonato accanto a questo repository (Windows 10/11 e Python
+Con py-Launch clonato accanto a questo repository (Windows 10/11 e Python
 3.14 a 64 bit):
 
 ```bat
-cd py-Launcher
+cd py-Launch
 build_custom.bat ..\py-Software\py-<Nome>\ --out dist\py-Software\py-<Nome>
 ```
 
 Crea nella cartella indicata il launcher, lo zip di distribuzione e lo zip dei
 sorgenti, con la stessa struttura dei file su SourceForge. Per creare un
 progetto nuovo, preparare il programma e scegliere cosa includere vedi
-[CUSTOM_BUILD.md](https://github.com/UncleDan/py-Launcher/blob/main/CUSTOM_BUILD.md).
+[CUSTOM_BUILD.md](https://github.com/UncleDan/py-Launch/blob/main/CUSTOM_BUILD.md).
 
 ### Pacchetti
 
@@ -90,7 +90,7 @@ Ogni programma ha il proprio branch, creato da `main` (per esempio `firefox`,
 
 ### Licenze
 
-py-Launcher è distribuito con licenza GNU GPL v2. Ogni programma mantiene la
+py-Launch è distribuito con licenza GNU GPL v2. Ogni programma mantiene la
 propria licenza, indicata in `[Group] License` nell'INI e in
 `ReadMe\release.txt` del pacchetto.
 
@@ -114,18 +114,18 @@ The program is **never** in the repository: `Bin\` stays out.
 
 ### Building a launcher
 
-With py-Launcher cloned next to this repository (64-bit Windows 10/11 and
+With py-Launch cloned next to this repository (64-bit Windows 10/11 and
 Python 3.14):
 
 ```bat
-cd py-Launcher
+cd py-Launch
 build_custom.bat ..\py-Software\py-<Name>\ --out dist\py-Software\py-<Name>
 ```
 
 It creates the launcher, the distribution zip and the source zip in the given
 folder, with the same layout as the files on SourceForge. To create a new
 project, prepare the program and choose what to include, see
-[CUSTOM_BUILD.en.md](https://github.com/UncleDan/py-Launcher/blob/main/CUSTOM_BUILD.en.md).
+[CUSTOM_BUILD.en.md](https://github.com/UncleDan/py-Launch/blob/main/CUSTOM_BUILD.en.md).
 
 ### Packages
 
@@ -142,6 +142,6 @@ Each program has its own branch, created from `main` (for example `firefox`,
 
 ### Licences
 
-py-Launcher is released under the GNU GPL v2. Each program keeps its own
+py-Launch is released under the GNU GPL v2. Each program keeps its own
 licence, stated in `[Group] License` in the INI and in the package's
 `ReadMe\release.txt`.
