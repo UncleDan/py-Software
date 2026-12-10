@@ -1,21 +1,50 @@
 # py-Software
 
-**Progetti dei launcher portatili di py-PenPack, uno per programma.**
-*py-PenPack portable launcher projects, one per program.*
+<p align="center"><b>Programmi portatili per Windows 10/11 a 64 bit</b><br>
+<i>Portable programs for 64-bit Windows 10/11</i></p>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-PenPack"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/icon/default.svg" width="80" alt="py-PenPack"><br><b>py-PenPack</b></a><br>il menu dei programmi, clone Python del menu di winPenPack<br><i>the program menu, a Python clone of the winPenPack menu</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-Launcher"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/alternative-icons/verde_O.svg" width="80" alt="py-Launcher"><br><b>py-Launcher</b></a><br>il launcher che rende portatile un programma<br><i>the launcher that makes a program portable</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://github.com/UncleDan/py-Software"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/alternative-icons/arancio_B.svg" width="80" alt="py-Software"><br><b>py-Software</b></a><br>i progetti dei launcher, uno per programma<br><i>launcher projects, one per program</i></td>
+    <td align="center" valign="top" width="25%"><a href="https://sourceforge.net/projects/py-penpack/files/"><img src="https://raw.githubusercontent.com/UncleDan/py-Launcher/main/alternative-icons/rosso_R.svg" width="80" alt="Download"><br><b>Download</b></a><br>i pacchetti pronti su SourceForge<br><i>ready-made packages on SourceForge</i></td>
+  </tr>
+</table>
+
+Ogni programma si avvia da una sua cartella, anche su una chiavetta USB, e tiene
+lì impostazioni, profilo e dati, senza installazione. I launcher `py-<Nome>.exe`
+sono compilati con py-Launcher, clone Python di X-Launcher 1.5.4; il menu
+py-PenPack, clone Python del menu di winPenPack, li raccoglie e li avvia.
+
+*Each program starts from its own folder, even on a USB stick, and keeps its
+settings, profile and data there, without installation. The `py-<Name>.exe`
+launchers are built with py-Launcher, a Python clone of X-Launcher 1.5.4; the
+py-PenPack menu, a Python clone of the winPenPack menu, gathers and starts
+them.*
+
+> py-Launcher e py-PenPack sono cloni Python indipendenti di X-Launcher e del
+> menu di winPenPack (winPenPack Net Menu), basati sul lavoro del progetto
+> [winPenPack](http://www.winpenpack.com/) (Danilo Leggieri, Gabriele
+> Tittonel, Roberto Bragaglia e winPenPack Development Team). Non sono prodotti
+> ufficiali di winPenPack. Codice scritto con l'assistenza di un'IA (Claude) e
+> verificato con test automatici.
+>
+> *py-Launcher and py-PenPack are independent Python clones of X-Launcher and
+> of the winPenPack menu (winPenPack Net Menu), based on the work of the
+> winPenPack project. They are not official winPenPack products. Code written
+> with the help of an AI (Claude) and checked with automated tests.*
+
+---
+
+**py-Software** — i progetti dei launcher di py-PenPack, uno per programma.
+*py-PenPack launcher projects, one per program.*
 
 [Italiano](#italiano) · [English](#english)
 
 ---
 
 ## Italiano
-
-py-Software contiene i progetti dei launcher di
-[py-PenPack](https://sourceforge.net/projects/py-penpack/files/): launcher
-portatili nello stile di winPenPack, che avviano un programma tenendo
-impostazioni, profilo e dati nella propria cartella (`User\`, `Documents\`,
-`Downloads\`), senza installazione. I launcher si compilano con
-[py-Launcher](https://github.com/UncleDan/py-Launcher), clone Python di
-X-Launcher 1.5.4.
 
 ### Contenuto
 
@@ -25,7 +54,7 @@ Una cartella `py-<Nome>\` per programma (per esempio `py-Firefox\`,
 | File | Contenuto |
 |---|---|
 | `py-<Nome>.ini` | INI del launcher: come rendere portatile il programma (di solito partendo dall'INI winPenPack `X-<Nome>`) |
-| `build.ini` | impostazioni di build, non distribuite: programma incluso o no nello zip (`WithBin`), icona libera (`FreeGraphics`), programma scaricato al primo avvio (`BuildMozilla`, `BuildLazarus`) |
+| `build.ini` | impostazioni di build, non distribuite: programma incluso o no nello zip (`WithBin`), icona libera (`FreeGraphics`), programma scaricato al primo avvio (`Download` e la ricetta `[Download]`) |
 | `graphics\` | icona (`x-icon.ico`) ed eventuale splash (`x-splash.jpg`) |
 | `files\`, `ReadMe\` | facoltativi: file copiato all'avvio (`x-default`) e note aggiunte al pacchetto |
 
@@ -38,12 +67,12 @@ Con py-Launcher clonato accanto a questo repository (Windows 10/11 e Python
 
 ```bat
 cd py-Launcher
-build_custom.bat ..\py-Software\py-<Nome>\
+build_custom.bat ..\py-Software\py-<Nome>\ --out dist\py-Software\py-<Nome>
 ```
 
-Crea in `dist\custom\` il launcher, lo zip di distribuzione e lo zip dei
-sorgenti. Per creare un progetto nuovo, preparare il programma e scegliere cosa
-includere vedi
+Crea nella cartella indicata il launcher, lo zip di distribuzione e lo zip dei
+sorgenti, con la stessa struttura dei file su SourceForge. Per creare un
+progetto nuovo, preparare il programma e scegliere cosa includere vedi
 [CUSTOM_BUILD.md](https://github.com/UncleDan/py-Launcher/blob/main/CUSTOM_BUILD.md).
 
 ### Pacchetti
@@ -61,24 +90,13 @@ Ogni programma ha il proprio branch, creato da `main` (per esempio `firefox`,
 
 ### Licenze
 
-- py-Launcher è distribuito con licenza GNU GPL v2. Ogni programma mantiene la
-  propria licenza, indicata in `[Group] License` nell'INI e in
-  `ReadMe\release.txt` del pacchetto.
-- Basato sul lavoro del progetto [winPenPack](http://www.winpenpack.com/)
-  (Danilo Leggieri, Gabriele Tittonel e winPenPack Development Team). Non è un
-  prodotto ufficiale di winPenPack.
+py-Launcher è distribuito con licenza GNU GPL v2. Ogni programma mantiene la
+propria licenza, indicata in `[Group] License` nell'INI e in
+`ReadMe\release.txt` del pacchetto.
 
 ---
 
 ## English
-
-py-Software holds the launcher projects of
-[py-PenPack](https://sourceforge.net/projects/py-penpack/files/):
-winPenPack-style portable launchers that start a program keeping settings,
-profile and data in their own folder (`User\`, `Documents\`, `Downloads\`),
-without installing anything. The launchers are built with
-[py-Launcher](https://github.com/UncleDan/py-Launcher), a Python clone of
-X-Launcher 1.5.4.
 
 ### Contents
 
@@ -88,7 +106,7 @@ One `py-<Name>\` folder per program (for example `py-Firefox\`,
 | File | Content |
 |---|---|
 | `py-<Name>.ini` | launcher INI: how to make the program portable (usually starting from the winPenPack `X-<Name>` INI) |
-| `build.ini` | build settings, not distributed: program included in the zip or not (`WithBin`), free icon (`FreeGraphics`), program downloaded on first start (`BuildMozilla`, `BuildLazarus`) |
+| `build.ini` | build settings, not distributed: program included in the zip or not (`WithBin`), free icon (`FreeGraphics`), program downloaded on first start (`Download` and the `[Download]` recipe) |
 | `graphics\` | icon (`x-icon.ico`) and optional splash (`x-splash.jpg`) |
 | `files\`, `ReadMe\` | optional: file copied on start (`x-default`) and notes added to the package |
 
@@ -101,12 +119,12 @@ Python 3.14):
 
 ```bat
 cd py-Launcher
-build_custom.bat ..\py-Software\py-<Name>\
+build_custom.bat ..\py-Software\py-<Name>\ --out dist\py-Software\py-<Name>
 ```
 
-It creates the launcher, the distribution zip and the source zip in
-`dist\custom\`. To create a new project, prepare the program and choose what to
-include, see
+It creates the launcher, the distribution zip and the source zip in the given
+folder, with the same layout as the files on SourceForge. To create a new
+project, prepare the program and choose what to include, see
 [CUSTOM_BUILD.en.md](https://github.com/UncleDan/py-Launcher/blob/main/CUSTOM_BUILD.en.md).
 
 ### Packages
@@ -124,9 +142,6 @@ Each program has its own branch, created from `main` (for example `firefox`,
 
 ### Licences
 
-- py-Launcher is released under the GNU GPL v2. Each program keeps its own
-  licence, stated in `[Group] License` in the INI and in the package's
-  `ReadMe\release.txt`.
-- Based on the work of the [winPenPack](http://www.winpenpack.com/) project
-  (Danilo Leggieri, Gabriele Tittonel and winPenPack Development Team). Not an
-  official winPenPack product.
+py-Launcher is released under the GNU GPL v2. Each program keeps its own
+licence, stated in `[Group] License` in the INI and in the package's
+`ReadMe\release.txt`.
