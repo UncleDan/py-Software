@@ -9,7 +9,7 @@
     <td align="center" valign="top" width="20%"><a href="https://github.com/pyportapack/py-Launch"><img src="https://raw.githubusercontent.com/pyportapack/py-Launch/1.3.1-branch/alternative-icons/verde_O.svg" width="80" alt="py-Launch"><br><b>py-Launch</b></a><br>il launcher che rende portatile un programma<br><i>the launcher that makes a program portable</i></td>
     <td align="center" valign="top" width="20%"><a href="https://github.com/pyportapack/py-Software"><img src="https://raw.githubusercontent.com/pyportapack/py-Launch/1.3.1-branch/alternative-icons/arancio_B.svg" width="80" alt="py-Software"><br><b>py-Software</b></a><br>i progetti dei launcher, uno per programma<br><i>launcher projects, one per program</i></td>
     <td align="center" valign="top" width="20%"><a href="https://github.com/pyportapack/py-MultiPack"><img src="https://raw.githubusercontent.com/pyportapack/py-Launch/1.3.1-branch/alternative-icons/blu_S.svg" width="80" alt="py-MultiPack"><br><b>py-MultiPack</b></a><br>avvia insieme più suite, con o senza unità virtuali<br><i>starts several suites together, with or without virtual drives</i></td>
-    <td align="center" valign="top" width="20%"><a href="https://sourceforge.net/projects/py-penpack/files/"><img src="https://raw.githubusercontent.com/pyportapack/py-Launch/1.3.1-branch/alternative-icons/rosso_D.svg" width="80" alt="Download"><br><b>Download</b></a><br>i pacchetti pronti su SourceForge<br><i>ready-made packages on SourceForge</i></td>
+    <td align="center" valign="top" width="20%"><a href="https://sourceforge.net/projects/py-portapack/files/"><img src="https://raw.githubusercontent.com/pyportapack/py-Launch/1.3.1-branch/alternative-icons/rosso_D.svg" width="80" alt="Download"><br><b>Download</b></a><br>i pacchetti pronti su SourceForge<br><i>ready-made packages on SourceForge</i></td>
   </tr>
 </table>
 
@@ -81,7 +81,7 @@ progetto nuovo, preparare il programma e scegliere cosa includere vedi
 ### Pacchetti
 
 I pacchetti pronti sono su
-[SourceForge](https://sourceforge.net/projects/py-penpack/files/), in
+[SourceForge](https://sourceforge.net/projects/py-portapack/files/), in
 `py-Software/py-<Nome>/`. A seconda della licenza contengono il programma
 oppure solo il launcher; alcuni programmi (per esempio Firefox, Thunderbird e
 Lazarus) vengono scaricati dal sito ufficiale al primo avvio.
@@ -133,7 +133,7 @@ project, prepare the program and choose what to include, see
 ### Packages
 
 Ready-made packages are on
-[SourceForge](https://sourceforge.net/projects/py-penpack/files/), in
+[SourceForge](https://sourceforge.net/projects/py-portapack/files/), in
 `py-Software/py-<Name>/`. Depending on the licence they contain the program or
 the launcher only; some programs (for example Firefox, Thunderbird and Lazarus)
 are downloaded from the official site on first start.
