@@ -7,7 +7,7 @@ Supremo Remote Control e' un software commerciale di Nanosystems S.r.l.
 (https://www.supremocontrol.com/), distribuito secondo la sua licenza.
 "Supremo" e il suo logo sono marchi dei rispettivi proprietari.
 
-py-Supremo e' soltanto un launcher (py-Launcher + un file INI), nato come
+py-Supremo e' soltanto un launcher (py-Launch + un file INI), nato come
 utilita' personale all'interno di py-Software:
 
 - non e' affiliato a Nanosystems S.r.l. ne' da essa approvato o supportato;
@@ -20,7 +20,7 @@ di Nanosystems: per ogni uso che li richieda (per esempio l'uso commerciale)
 serve una licenza valida. Chi usa py-Supremo ne e' responsabile.
 
 Se ritieni che qualcosa in questo progetto violi i tuoi diritti, apri una
-segnalazione su https://github.com/UncleDan/py-Software e verra' rimosso.
+segnalazione su https://github.com/pyportapack/py-Software e verra' rimosso.
 
 
 ENGLISH
@@ -29,7 +29,7 @@ Supremo Remote Control is commercial software by Nanosystems S.r.l.
 (https://www.supremocontrol.com/), distributed under its own license.
 "Supremo" and its logo are trademarks of their respective owners.
 
-py-Supremo is only a launcher (py-Launcher + an INI file), made as a personal
+py-Supremo is only a launcher (py-Launch + an INI file), made as a personal
 utility within py-Software:
 
 - it is not affiliated with, endorsed or supported by Nanosystems S.r.l.;
@@ -42,4 +42,4 @@ terms: any use that requires it (for example commercial use) needs a valid
 license. Users of py-Supremo are responsible for their own use.
 
 If you believe something in this project infringes your rights, open an
-issue at https://github.com/UncleDan/py-Software and it will be removed.
+issue at https://github.com/pyportapack/py-Software and it will be removed.
