@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<GeneralSettings version="1.0">
+  <property name="TextEditors" type="System.String">
+    <value>-|@@|%1|@@|*|@@|0|@@|True</value>
+  </property>
+</GeneralSettings>
